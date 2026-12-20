@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=77.0.3", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "buglab-swarm"
 version = "0.1.0"
 description = "Installable bug-hunting swarm API and CLI for browser, API workflow, and command/data QA."
 requires-python = ">=3.11"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
   "playwright>=1.65.2",
   "openai>=3.55.1",
